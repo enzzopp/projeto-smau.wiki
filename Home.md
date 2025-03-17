@@ -1,7 +1,7 @@
 # 🌳 SMAU - Sistema de Mapeamento de Árvores Urbanas
 
 ## 📌 Sobre o Projeto  
-O **SMAU – Sistema de Mapeamento da Arborização Urbana** tem como objetivo mapear **90% das árvores do bairro X** por meio da coleta manual de dados feita por uma equipe especializada. Durante o levantamento, serão registradas informações como **espécie, estado de saúde, altura e localização** de cada árvore.  
+O **SMAU – Sistema de Mapeamento da Arborização Urbana** tem como objetivo mapear **90% das árvores da cidade X** por meio da coleta manual de dados feita por uma equipe especializada. Durante o levantamento, serão registradas informações como **espécie, estado de saúde, altura e localização** de cada árvore.  
 
 Com essas informações organizadas em um banco de dados, será possível aprimorar a **gestão da arborização urbana**, prevenindo quedas, otimizando os processos de manutenção e promovendo um ambiente mais sustentável e seguro para a população.  
 
