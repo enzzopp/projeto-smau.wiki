@@ -15,9 +15,9 @@
 
 | ID   | Requisito Não Funcional | Descrição |
 |------|-------------------------|-----------|
-| RNF01 | Tempo de carregamento | O sistema deve manter um tempo máximo de 3 segundos para carregamento de qualquer página. |
+| RNF01 | Usabilidade | O sistema deve manter um tempo máximo de 3 segundos para carregamento de qualquer página. |
 | RNF02 | Compatibilidade com a LGPD | O sistema deve estar em conformidade com a Lei Geral de Proteção de Dados (LGPD). |
 | RNF03 | Confiabilidade | O sistema deve oferecer serviços estáveis e confiáveis com uma disponibilidade de 24/7, com no máximo 1% de tempo inativo. |
-| RNF04 | Disponibilidade 24/7 | O sistema deve estar disponível 24 horas por dia, 7 dias por semana. |
-| RNF05 | Guia básico de instruções | Deve ser fornecido um guia básico de instruções para usuários da comunidade. |
+| RNF04 | Disponibilidade | O sistema deve estar disponível 24 horas por dia, 7 dias por semana. |
+| RNF05 | Explicabilidade | Deve ser fornecido um guia básico de instruções para usuários da comunidade. |
 
