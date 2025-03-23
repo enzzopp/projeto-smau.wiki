@@ -1,4 +1,4 @@
-| ID da História | Detalhes |
+| ID | Detalhes |
 |----------------|----------|
 | HU01 | Como prefeitura, quero ter uma predição de quedas de árvores baseada nos dados de saúde da árvore. |
 | HU02 | Como prefeitura, quero cadastrar as árvores presentes na cidade de São Paulo. |
