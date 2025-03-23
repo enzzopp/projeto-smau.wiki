@@ -2,12 +2,12 @@
 |-----|---------------------|-------|------------|-------------|
 | HU01 | Como prefeitura, eu quero ter uma predição de quedas de árvores baseada nos dados de saúde da árvore. | 8 | Baixa | Necessário uma base de dados bem estruturada e completa para iniciar a análise dos dados. |
 | HU02 | Como prefeitura, eu quero cadastrar as árvores presentes na cidade de São Paulo. | 1 | Alta | É o modelo de negócio central do projeto, a partir dele conseguimos estruturar os demais requisitos. |
-| HU03 | Como prefeitura, eu quero realizar a atualização do status das árvores previamente cadastradas. | 2 | Alta | - |
-| HU04 | Como prefeitura, eu quero relatórios sobre a situação da arborização e das podas realizadas na cidade. | 6 | Média | - |
-| HU05 | Como usuário cidadão, quero abrir solicitações/chamados de podas de árvores e/ou retirada de árvores caídas. | 3 | Alta | - |
-| HU06 | Como prefeitura, quero receber solicitações/chamados de usuários cidadãos sobre a manutenção e situação geral das árvores de determinada região. | 3 | Alta | - |
-| HU07 | Como usuários cidadãos, quero receber alertas de risco sobre quedas de árvores. | 7 | Média | - |
-| HU08 | Como prefeitura, quero emitir alertas de queda de árvores para usuários cidadãos. | 7 | Média | - |
-| HU10 | Como usuário do sistema e prefeitura, quero acessar e visualizar o mapa interativo do status e informações arbóreo. | 5 | Média | - |
-| HU11 | Como cidadão, eu quero me cadastrar no sistema da SMAU. | 4 | Média | - |
-| HU12 | Como prefeitura, quero me cadastrar no sistema da SMAU com perfil de administrador. | 4 | Média | - |
+| HU03 | Como prefeitura, eu quero realizar a atualização do status das árvores previamente cadastradas. | 2 | Alta | Essencial para a manutenção contínua e gestão eficaz das árvores, impactando diretamente a saúde e segurança pública. |
+| HU04 | Como prefeitura, eu quero relatórios sobre a situação da arborização e das podas realizadas na cidade. | 6 | Média | Importante para o planejamento urbano e gestão ambiental, mas secundário em relação ao cadastro e manutenção das árvores. |
+| HU05 | Como usuário cidadão, quero abrir solicitações/chamados de podas de árvores e/ou retirada de árvores caídas. | 3 | Alta | Crítico para a operação responsiva do serviço público, permitindo intervenção rápida em casos de emergência. |
+| HU06 | Como prefeitura, quero receber solicitações/chamados de usuários cidadãos sobre a manutenção e situação geral das árvores de determinada região. | 3 | Alta | Fundamental para a gestão efetiva e resposta às preocupações dos cidadãos, aumentando a satisfação e segurança dos residentes. |
+| HU07 | Como usuários cidadãos, quero receber alertas de risco sobre quedas de árvores. | 7 | Média | Importante para a segurança pública, mas depende da implementação efetiva de outras funcionalidades como a manutenção e o cadastro de árvores. |
+| HU08 | Como prefeitura, quero emitir alertas de queda de árvores para usuários cidadãos. | 7 | Média | Complementar ao HU07, essencial para a prevenção de acidentes, mas não tão crítico quanto as operações diretas de manutenção. |
+| HU10 | Como usuário do sistema e prefeitura, quero acessar e visualizar o mapa interativo do status e informações arbóreo. | 5 | Média | Útil para o monitoramento e planejamento geral, mas não imediatamente necessário para as operações diárias. |
+| HU11 | Como cidadão, eu quero me cadastrar no sistema da SMAU. | 4 | Média | Importante para a interação com o sistema e acesso a serviços personalizados, facilitando a gestão de solicitações. |
+| HU12 | Como prefeitura, quero me cadastrar no sistema da SMAU com perfil de administrador. | 4 | Média | Necessário para a gestão eficiente do sistema e controle de acesso às funcionalidades administrativas. |
