@@ -45,27 +45,6 @@ A implementação deste projeto trará diversos impactos positivos para a cidade
 - Planejamento eficiente da alocação de equipes e equipamentos de manutenção.  
 - Redução de prejuízos causados por quedas de árvores sobre bens públicos e privados.  
 
-## 📅 Cronograma do Projeto  
-O projeto será executado em **quatro fases**:  
-
-🔹 [**Iniciação**](fase1/README.md)
-- Canvas, Definição de Projeto e
-Pesquisa de Reuso.
-
-🔹 [**Planejamento**](fase2/README.md)  
-
-🔹 [**Execução**](fase3/README.md)
-Escopo, Estimativas, custos, riscos.
-
-🔹 [**Encerramento**](fase4/README.md)
-Avaliação qualitativa e quantitativa . 
-
-## 🔧 Tecnologias e Metodologia  
-- **Coleta manual de dados** feita por equipe da prefeitura e/ou munícipes.  
-- **Uso de mapas e coordenadas geográficas** para registro da localização exata das árvores.  
-- **Banco de dados estruturado** para armazenamento e análise das informações.  
-- **Ferramentas de visualização** para gerar relatórios e mapas interativos.  
-
 ## 📌 Conclusão  
 O **SMAU - Sistema de Mapeamento de Árvores Urbanas** é uma iniciativa essencial para tornar a cidade mais segura, sustentável e eficiente na gestão ambiental. Com a coleta e organização dos dados, será possível reduzir riscos de quedas, otimizar a manutenção, melhorar a qualidade do ar e criar um planejamento urbano mais inteligente.  
 
