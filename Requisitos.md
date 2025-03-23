@@ -1,4 +1,4 @@
-# Requisitos Funcionais
+# 📌 Requisitos Funcionais
 
 | ID  |      Descrição      |
 |-----|---------------------|
@@ -11,7 +11,7 @@
 | RF07 | O sistema deve oferecer um mapa interativo do status arbóreo. |
 | RF08 | O sistema deve permitir o cadastro de usuários. |
 
-# Requisitos Não Funcionais
+# 📌 Requisitos Não Funcionais
 
 | ID   | Requisito Não Funcional | Descrição |
 |------|-------------------------|-----------|
