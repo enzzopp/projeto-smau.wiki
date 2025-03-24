@@ -59,5 +59,6 @@
 | Requisito Funcional | História de Usuário | Critério de Aceitação | Detalhe |
 |---------------------|---------------------|-----------------------|---------|
 | RF08                | HU11 – Como cidadão, eu quero me cadastrar no sistema da SMAU. | Dado | Que o usuário está acessando o sistema da SMAU e pode se cadastrar. |
-|                     | HU12 – Como prefeitura, quero me cadastrar no sistema da SMAU com perfil de administrador. | Quando | O usuário clicar na página de cadastro. |
+|                     | HU12 – Como prefeitura, quero me cadastrar no sistema da SMAU com perfil de administrador. 
+                                            | Quando | O usuário clicar na página de cadastro. |
 |                     |                     | Então | O sistema permitirá que o usuário crie um perfil de cadastro. |
