@@ -20,4 +20,7 @@
 | RNF03 | Confiabilidade | O sistema deve oferecer serviços estáveis e confiáveis com uma disponibilidade de 24/7, com no máximo 1% de tempo inativo. |
 | RNF04 | Disponibilidade | O sistema deve estar disponível 24 horas por dia, 7 dias por semana. |
 | RNF05 | Usabilidade| Deve ser fornecido um guia básico de instruções para usuários da comunidade. |
+| RNF06 | Ferramenta | O sistema deve ser desenvolvido utilizando a linguagem Javascript. |
+| RNF07 | Ferramenta| O sistema deve utilizar o banco de dados MongoDB |
+
 
