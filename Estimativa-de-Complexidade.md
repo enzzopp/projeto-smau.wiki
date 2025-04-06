@@ -10,7 +10,7 @@
 | UC_6: Realizar Cadastro Colaborador | 5                 | 1                 | 1         | 2                    | 9          | 1           | 9   | 18  | 4.5  |
 | UC_7: Atender Chamado            | 5                 | 1                 | 1         | 4                    | 11         | 1           | 11  | 18  | 5.5  |
 | UC_8: Alterar Status Chamado     | 5                 | 1                 | 1         | 2                    | 9          | 1           | 9   | 18  | 4.5  |
-| **TOTAL**                        |                   |                   |           |                      | **39.5**   |             |     |     |      |
+| **TOTAL**                        |                   |                   |           |                      |  |             |     |     |    **39.5**    |
 
 ---
 
