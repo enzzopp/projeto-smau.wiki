@@ -8,6 +8,6 @@
 | HU06 | Como prefeitura, quero receber solicitações/chamados de usuários cidadãos sobre a manutenção e situação geral das árvores de determinada região. |
 | HU07 | Como usuário cidadão, quero receber alertas de risco sobre quedas de árvores. |
 | HU08 | Como usuário prefeitura do sistema, quero emitir alertas de queda de árvores para usuários cidadãos. |
-| HU10 | Como usuário do sistema e prefeitura, quero acessar e visualizar o mapa interativo do status e informações arbóreo. |
-| HU11 | Como cidadão, eu quero me cadastrar no sistema da SMAU. |
-| HU12 | Como prefeitura, quero me cadastrar no sistema da SMAU com perfil de administrador. |
+| HU09 | Como usuário do sistema e prefeitura, quero acessar e visualizar o mapa interativo do status e informações arbóreo. |
+| HU10 | Como cidadão, eu quero me cadastrar no sistema da SMAU. |
+| HU11 | Como prefeitura, quero me cadastrar no sistema da SMAU com perfil de administrador. |
