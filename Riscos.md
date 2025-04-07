@@ -9,7 +9,7 @@
 ## Tecnologia
 | ID | Descrição | Fonte | Probabilidade | Impacto | Importância
 |--------------|-------------------|-----------------|-------------| ----------- |-------------|
-| RISC4 | Instabilidade das API. | Tecnologia | Alta | Alto | Alta
+| RISC4 | Instabilidade das API's. | Tecnologia | Alta | Alto | Alta
 | RISC5 | Versionamento de API's | Tecnologia | Média | Baixo | Baixa
 | RISC6 | Instabilidade nos serviços de banco de dados na nuvem. | Tecnologia | Média | Alto | Alta
 
