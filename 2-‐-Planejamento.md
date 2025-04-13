@@ -73,7 +73,7 @@
 | RISC8 | Ataques Cibernéticos. | Projeto | Média | Alto | Alta
 | RISC9 | Alto orçamento financeiro. | Projeto | Média | Médio | Média
 
-## Plano de Contingência e Mitigação de Riscos
+## 🔹 Plano de Contingência e Mitigação de Riscos
 ### Pessoa/Cliente
 
 | ID    | Ação de Mitigação (Probabilidade)                                                                 | Ação de Mitigação (Impacto)                                                                 |
