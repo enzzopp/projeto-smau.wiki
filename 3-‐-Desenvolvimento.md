@@ -7,6 +7,83 @@
 ![To be or not to be (1)](https://github.com/user-attachments/assets/667db974-7e87-46bf-80bb-4d8ca0767c39)
 ![To be or not to be (2)](https://github.com/user-attachments/assets/1b066ff7-0912-4963-91a8-1cfaef6e08b4)
 
+# 🔹 Detalhamento das Tarefas do Processo
+
+### 1. Cadastrar Usuário
+
+| Item                        | Descrição                                                                 |
+|-----------------------------|---------------------------------------------------------------------------|
+| **Dados de Entrada**        | Nome, CPF, Endereço, Telefone                                             |
+| **Passo a Passo**           | 1. Usuário acessa a função *Cadastrar*<br>2. Insere dados<br>3. Sistema verifica existência<br>4. Retorna mensagem |
+| **Mensagens do Sistema**    | ✅ Sucesso no cadastro<br>❌ Falha no cadastro<br>⚠️ Usuário já cadastrado |
+| **Dados de Saída**          | Mensagem do sistema                                                       |
+
+---
+
+### 2. Cadastrar Colaborador
+
+| Item                        | Descrição                                                                 |
+|-----------------------------|---------------------------------------------------------------------------|
+| **Dados de Entrada**        | Nome, CPF, Endereço, Telefone                                             |
+| **Passo a Passo**           | 1. Prefeitura acessa a função *Cadastrar*<br>2. Insere dados<br>3. Sistema verifica existência<br>4. Retorna mensagem |
+| **Mensagens do Sistema**    | ✅ Sucesso no cadastro<br>❌ Falha no cadastro<br>⚠️ Usuário já cadastrado |
+| **Dados de Saída**          | Mensagem do sistema                                                       |
+
+---
+
+### 3. Cadastrar Árvore
+
+| Item                        | Descrição                                                                 |
+|-----------------------------|---------------------------------------------------------------------------|
+| **Dados de Entrada**        | Localização, Última manutenção, Data, Idade da árvore, Condição atual     |
+| **Passo a Passo**           | 1. Prefeitura acessa a função *Cadastrar*<br>2. Insere dados via API de geolocalização<br>3. Sistema verifica existência<br>4. Retorna mensagem |
+| **Mensagens do Sistema**    | ✅ Sucesso no cadastro<br>❌ Falha no cadastro<br>⚠️ Árvore já cadastrada  |
+| **Dados de Saída**          | Mensagem do sistema                                                       |
+
+---
+
+### 4. Abrir Chamado
+
+| Item                        | Descrição                                                                 |
+|-----------------------------|---------------------------------------------------------------------------|
+| **Dados de Entrada**        | Localização, Condição Atual, Urgência, Foto/Vídeo                         |
+| **Passo a Passo**           | 1. Usuário acessa o menu *Chamado*<br>2. Envia informações<br>3. Sistema verifica existência do chamado<br>4. Retorna mensagem |
+| **Mensagens do Sistema**    | ✅ Sucesso no cadastro do chamado<br>❌ Falha no cadastro: chamado já aberto |
+| **Dados de Saída**          | Mensagem do sistema                                                       |
+
+---
+
+### 5. Atender Chamado
+
+| Item                        | Descrição                                                                 |
+|-----------------------------|---------------------------------------------------------------------------|
+| **Dados de Entrada**        | Logística interna, Prazo                                                  |
+| **Passo a Passo**           | 1. Prefeitura acessa o menu *Chamado*<br>2. Envia logística e prazo<br>3. Sistema altera status do chamado<br>4. Retorna mensagem |
+| **Mensagens do Sistema**    | ✅ Sucesso na alteração<br>❌ Falha na alteração                           |
+| **Dados de Saída**          | Mensagem do sistema                                                       |
+
+---
+
+### 6. Visualizar Mapa Arbóreo
+
+| Item                        | Descrição                                                                 |
+|-----------------------------|---------------------------------------------------------------------------|
+| **Dados de Entrada**        | Localização                                                               |
+| **Passo a Passo**           | 1. Prefeitura/Usuário acessa o mapa<br>2. Sistema acessa API de geolocalização<br>3. Verifica existência de árvores<br>4. Retorna mensagem |
+| **Mensagens do Sistema**    | ✅ Sucesso na busca<br>❌ Falha na busca                                   |
+| **Dados de Saída**          | Apresentação do Mapa Arbóreo                                              |
+
+---
+
+### 7. Selecionar Árvore
+
+| Item                        | Descrição                                                                 |
+|-----------------------------|---------------------------------------------------------------------------|
+| **Dados de Entrada**        | Localização                                                               |
+| **Passo a Passo**           | 1. Prefeitura/Usuário acessa o mapa<br>2. Acessa as especificações da árvore<br>3. Sistema verifica informações<br>4. Retorna mensagem |
+| **Mensagens do Sistema**    | ✅ Sucesso na busca<br>❌ Falha na busca                                   |
+| **Dados de Saída**          | Apresentação das informações da árvore                                    |
+
 
 
 # 🔹 Caso de Uso
