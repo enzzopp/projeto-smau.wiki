@@ -12,6 +12,255 @@
 # 🔹 Caso de Uso
 ![image](https://github.com/user-attachments/assets/be93b1c9-34db-480f-9258-45e7a297d893)
 
+## UC 01 - Visualizar Mapa Arbóreo
+
+| Item             | Descrição                                                                 |
+|------------------|---------------------------------------------------------------------------|
+| **Função**       | Visualizar o mapa arbóreo da região                                       |
+| **Atores**       | Prefeitura, Usuário, API                                                  |
+| **Pré-Condição** | Usuário e prefeitura devem ter acesso ao app e possuir um cadastro       |
+| **Pós-Condição** | Visualização do mapa arbóreo da região                                   |
+
+### Fluxo Principal
+
+| Etapa | Descrição                                                                 |
+|-------|---------------------------------------------------------------------------|
+| 1     | Ator seleciona a opção de visualizar o mapa arbóreo                      |
+| 2     | Sistema solicita localização via API (GPS)                               |
+| 3     | Sistema exibe dados das árvores próximas                                 |
+| 4     | Ator seleciona opção para visualizar informações de uma árvore           |
+| 5     | Ator seleciona uma ou mais árvores                                       |
+| 6     | Sistema obtém as informações das árvores selecionadas                    |
+| 7     | Sistema exibe as informações                                              |
+
+### Fluxo Alternativo
+
+| Etapa | Descrição                                                                 |
+|-------|---------------------------------------------------------------------------|
+| 1-3   | Mesmos passos do fluxo principal, sem selecionar árvore específica       |
+
+### Fluxo de Exceção
+
+| Situação                    | Ação do Sistema                             |
+|----------------------------|---------------------------------------------|
+| Falha na obtenção de dados | Sistema exibe mensagem de erro              |
+
+---
+
+## UC 02 - Visualizar Informações da Árvore
+
+| Item             | Descrição                                                         |
+|------------------|-------------------------------------------------------------------|
+| **Função**       | Visualizar informações de árvores da região                       |
+| **Atores**       | Prefeitura, Usuário                                               |
+| **Pré-Condição** | Estar visualizando o mapa arbóreo (UC 01)                         |
+| **Pós-Condição** | Informações das árvores são exibidas                              |
+
+### Fluxo Principal
+
+| Etapa | Descrição                                               |
+|-------|---------------------------------------------------------|
+| 1     | Ator seleciona árvore(s)                                |
+| 2     | Sistema envia dados cadastrados                         |
+| 3     | Sistema obtém informações das árvores selecionadas      |
+| 4     | Sistema exibe as informações                            |
+
+### Fluxo de Exceção
+
+| Situação                    | Ação do Sistema                             |
+|----------------------------|---------------------------------------------|
+| Falha na obtenção de dados | Sistema exibe mensagem de erro              |
+
+---
+
+## UC 03 - Realizar Cadastro de Usuário
+
+| Item             | Descrição                                                         |
+|------------------|-------------------------------------------------------------------|
+| **Função**       | Permitir a criação de nova conta                                  |
+| **Atores**       | Usuário                                                           |
+| **Pré-Condição** | Acesso à tela de cadastro                                         |
+| **Pós-Condição** | Nova conta criada e armazenada                                   |
+
+### Fluxo Principal
+
+| Etapa | Descrição                            |
+|-------|--------------------------------------|
+| 1     | Usuário acessa a tela de cadastro    |
+| 2     | Sistema exibe formulário             |
+| 3     | Usuário preenche campos obrigatórios |
+| 4     | Sistema valida e registra            |
+
+### Fluxo Alternativo
+
+| Situação                         | Ação do Sistema                                   |
+|----------------------------------|---------------------------------------------------|
+| Dados já existem no sistema      | Cadastro é invalidado e não é registrado          |
+
+### Fluxo de Exceção
+
+| Situação              | Ação do Sistema         |
+|----------------------|-------------------------|
+| Falha na validação   | Mensagem de erro exibida|
+
+---
+
+## UC 04 - Abrir Chamado
+
+| Item             | Descrição                                                                 |
+|------------------|---------------------------------------------------------------------------|
+| **Função**       | Abertura de chamado para retirada/poda de árvore                         |
+| **Atores**       | Usuário                                                                   |
+| **Pré-Condição** | Estar cadastrado e logado                                                 |
+| **Pós-Condição** | Chamado criado e enviado à prefeitura                                     |
+
+### Fluxo Principal
+
+| Etapa | Descrição                                                                 |
+|-------|---------------------------------------------------------------------------|
+| 1     | Login no app                                                              |
+| 2     | Menu principal exibido                                                    |
+| 3     | Usuário seleciona "Abrir chamado"                                         |
+| 4     | Sistema exibe opções: retirada/poda                                       |
+| 5     | Usuário escolhe o tipo de chamado                                         |
+| 6     | Sistema exibe formulário                                                  |
+| 7     | Usuário preenche e descreve motivo                                        |
+| 8     | Sistema valida o chamado                                                  |
+| 9     | Sistema registra o chamado                                                |
+| 10    | Notificação enviada à prefeitura                                          |
+
+### Fluxo Alternativo
+
+| Situação                                   | Ação do Sistema                                              |
+|-------------------------------------------|--------------------------------------------------------------|
+| Chamado duplicado                          | Sistema invalida, não registra e notifica o usuário          |
+
+### Fluxo de Exceção
+
+| Situação               | Ação do Sistema         |
+|------------------------|-------------------------|
+| Falha na validação     | Mensagem de erro exibida|
+
+---
+
+## UC 05 - Realizar Cadastro de Árvore
+
+| Item             | Descrição                                                                  |
+|------------------|----------------------------------------------------------------------------|
+| **Função**       | Cadastro de árvore no sistema                                              |
+| **Atores**       | Prefeitura, API                                                            |
+| **Pré-Condição** | Usuário deve ser colaborador e estar na página de cadastro de árvores      |
+| **Pós-Condição** | Nova árvore cadastrada no sistema                                          |
+
+### Fluxo Principal
+
+| Etapa | Descrição                                                 |
+|-------|-----------------------------------------------------------|
+| 1     | Login do usuário colaborador                              |
+| 2     | Menu principal exibido                                    |
+| 3     | Seleção da opção "Cadastrar nova árvore"                  |
+| 4     | Sistema obtém localização via API (GPS)                   |
+| 5     | Sistema exibe formulário de cadastro                      |
+| 6     | Usuário preenche e envia                                  |
+| 7     | Sistema valida e registra a árvore                        |
+
+### Fluxo Alternativo
+
+| Situação                             | Ação do Sistema                                              |
+|-------------------------------------|--------------------------------------------------------------|
+| Cadastro duplicado                  | Sistema invalida, não registra e notifica o colaborador      |
+
+### Fluxo de Exceção
+
+| Situação               | Ação do Sistema         |
+|------------------------|-------------------------|
+| Falha na validação     | Mensagem de erro exibida|
+
+---
+
+## UC 06 - Realizar Cadastro de Colaborador
+
+| Item             | Descrição                                                           |
+|------------------|---------------------------------------------------------------------|
+| **Função**       | Permitir que novo colaborador crie conta                            |
+| **Atores**       | Prefeitura                                                          |
+| **Pré-Condição** | Acesso ao app e à tela de cadastro                                  |
+| **Pós-Condição** | Nova conta de colaborador criada e armazenada                      |
+
+### Fluxo Principal
+
+| Etapa | Descrição                                  |
+|-------|--------------------------------------------|
+| 1     | Usuário acessa a tela de cadastro          |
+| 2     | Seleciona opção "Cadastrar como colaborador"|
+| 3     | Sistema exibe formulário                   |
+| 4     | Usuário preenche dados                     |
+| 5     | Sistema valida e registra                  |
+
+### Fluxo Alternativo
+
+| Situação                         | Ação do Sistema                                   |
+|----------------------------------|---------------------------------------------------|
+| Dados já existem no sistema      | Cadastro é invalidado e não é registrado          |
+
+### Fluxo de Exceção
+
+| Situação              | Ação do Sistema         |
+|-----------------------|-------------------------|
+| Falha na validação    | Mensagem de erro exibida|
+
+---
+
+## UC 07 - Atender Chamado
+
+| Item             | Descrição                                                                   |
+|------------------|-----------------------------------------------------------------------------|
+| **Função**       | Estipular prazo para concluir tarefa de chamado                            |
+| **Atores**       | Prefeitura                                                                  |
+| **Pré-Condição** | Pelo menos um chamado deve estar cadastrado                                |
+| **Pós-Condição** | Usuário recebe o prazo estimado para atendimento                           |
+
+### Fluxo Principal
+
+| Etapa | Descrição                                                              |
+|-------|------------------------------------------------------------------------|
+| 1     | Prefeitura recebe o chamado                                            |
+| 2     | Define logística interna                                               |
+| 3     | Calcula prazo com base na logística                                   |
+| 4     | Sistema registra prazo e notifica o usuário                           |
+
+### Fluxo de Exceção
+
+| Situação               | Ação do Sistema                         |
+|------------------------|-----------------------------------------|
+| Falha ao registrar prazo | Mensagem de erro exibida               |
+
+---
+
+## UC 08 - Alterar Status do Chamado
+
+| Item             | Descrição                                                           |
+|------------------|---------------------------------------------------------------------|
+| **Função**       | Alterar o status de chamados                                        |
+| **Atores**       | Prefeitura                                                          |
+| **Pré-Condição** | Chamado cadastrado e em processo                                    |
+| **Pós-Condição** | Status do chamado é atualizado para o usuário                       |
+
+### Fluxo Principal
+
+| Etapa | Descrição                                                         |
+|-------|-------------------------------------------------------------------|
+| 1     | Prefeitura seleciona um ou mais chamados                          |
+| 2     | Atualiza status para: "em andamento", "concluído", ou "rejeitado"|
+| 3     | Sistema registra e notifica o usuário                             |
+
+### Fluxo de Exceção
+
+| Situação                      | Ação do Sistema             |
+|-------------------------------|-----------------------------|
+| Falha na alteração de status  | Mensagem de erro exibida    |
+
+
 
 # 🔹 Regra de Negócio
 | ID  | Regra de Negócio | História Associada | Requisito Associado |
