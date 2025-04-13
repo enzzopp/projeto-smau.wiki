@@ -130,6 +130,5 @@
 | RISC9 | Redefinir o escopo do projeto priorizando entregas de maior valor e renegociar orçamento.             |
 
 
-
-#🔹 Cronograma
+# 🔹 Cronograma
 
