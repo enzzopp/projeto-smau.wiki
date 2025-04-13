@@ -14,6 +14,8 @@
 | HU10 | Como cidadão, eu quero me cadastrar no sistema da SMAU. |
 | HU11 | Como prefeitura, quero me cadastrar no sistema da SMAU com perfil de administrador. |
 - [Detalhamento Histórias do Usuário](https://github.com/enzzopp/projeto-smau/wiki/2.1-%E2%80%90-Detalhamento-Planejamento#avalia%C3%A7%C3%A3o-hist%C3%B3rias-de-usu%C3%A1rio)
+- [Detalhamento Priorização Histórias do Usuário] (https://github.com/enzzopp/projeto-smau/wiki/2.1-%E2%80%90-Detalhamento-Planejamento#avalia%C3%A7%C3%A3o-prioriza%C3%A7%C3%A3o-hist%C3%B3rias-de-usu%C3%A1rio)
+
 # 🔹 Estimativas de Complexidade
 ![image](https://github.com/user-attachments/assets/8bbb8c94-84a6-4772-ab0c-db518a38bd89)
 
