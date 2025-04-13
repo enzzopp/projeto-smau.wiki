@@ -14,9 +14,7 @@
 | HU10 | Como cidadão, eu quero me cadastrar no sistema da SMAU. |
 | HU11 | Como prefeitura, quero me cadastrar no sistema da SMAU com perfil de administrador. |
 
-Detalhamento
-
-## 🔹 HU / Backlog
+## 🔹 Detalhamento HU / Backlog:
 
 ## RF01 – Previsão de Quedas de Árvores
 
