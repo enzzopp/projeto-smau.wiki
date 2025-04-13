@@ -15,6 +15,8 @@
 | HU11 | Como prefeitura, quero me cadastrar no sistema da SMAU com perfil de administrador. |
 
 # 🔹 Estimativas de Complexidade
+![image](https://github.com/user-attachments/assets/8bbb8c94-84a6-4772-ab0c-db518a38bd89)
+
 ## Casos de Uso (UC)
 
 | UC                              | Tipo de interação | Regras de Negócio | Entidades | Tipos de manipulação | Total PNAs | Coeficiente | PA  | DA  | PUC  |
