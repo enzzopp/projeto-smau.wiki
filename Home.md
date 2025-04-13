@@ -12,7 +12,7 @@ Com essas informações organizadas em um banco de dados, será possível aprimo
 ### 🔹 1. Iniciação:
 Documentação inicial com foco na estrutura conceitual.
 
-- [Canvas](https://github.com/enzzopp/projeto-smau/wiki/01-Iniciação
+- [Canvas][(https://github.com/enzzopp/projeto-smau/wiki/01-Iniciação](https://github.com/enzzopp/projeto-smau/wiki/01-%E2%80%90-Inicia%C3%A7%C3%A3o)
 
 ---
 
