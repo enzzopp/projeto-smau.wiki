@@ -12,6 +12,7 @@
 # 🔹 Caso de Uso
 ![image](https://github.com/user-attachments/assets/be93b1c9-34db-480f-9258-45e7a297d893)
 
+# 🔹 Detalhamento Casos de Uso
 ## UC 01 - Visualizar Mapa Arbóreo
 
 | Item             | Descrição                                                                 |
