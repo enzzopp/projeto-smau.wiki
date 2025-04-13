@@ -3,9 +3,11 @@
 ![424689330-0da75657-efe3-459b-992a-5891e285c869](https://github.com/user-attachments/assets/076a9b77-7247-4a25-82c3-7e4dc2d06fe6)
 
 # 🔹 Modelo Proposto (To-Be)
-![To be or not to be (1)](https://github.com/user-attachments/assets/9b5f1020-4194-41f9-973b-a78adaebad05)
-![To be or not to be (2)](https://github.com/user-attachments/assets/686a556d-365c-4830-9654-6357543c5060)
-![To be or not to be (3)](https://github.com/user-attachments/assets/b7acbe57-7858-4d8f-a12f-49ce47b4581a)
+![To be or not to be](https://github.com/user-attachments/assets/e3df7908-e84a-4d64-b139-e1455f89cb4e)
+![To be or not to be (1)](https://github.com/user-attachments/assets/667db974-7e87-46bf-80bb-4d8ca0767c39)
+![To be or not to be (2)](https://github.com/user-attachments/assets/1b066ff7-0912-4963-91a8-1cfaef6e08b4)
+
+
 
 # 🔹 Caso de Uso
 ![image](https://github.com/user-attachments/assets/be93b1c9-34db-480f-9258-45e7a297d893)
