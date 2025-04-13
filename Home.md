@@ -9,8 +9,6 @@ Com essas informações organizadas em um banco de dados, será possível aprimo
 
 ## 🧭 Fases do Projeto
 
-### 🔹 1. Iniciação:
-Documentação inicial com foco na estrutura conceitual.
 
 ### 🔹 1. Iniciação:
 Documentação inicial com foco na estrutura conceitual.
