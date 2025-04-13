@@ -31,7 +31,7 @@
 | UC_8: Alterar Status Chamado     | 5                 | 1                 | 1         | 2                    | 9          | 1           | 9   | 18  | 4.5  |
 | **TOTAL**                        |                   |                   |           |                      |  |             |     |     |    **39.5**    |
 
-- [Detalhamento Avaliação de Complexidade](https://github.com/enzzopp/projeto-smau/wiki/2.1-%E2%80%90-Detalhamento-Planejamento#avalia%C3%A7%C3%A3o-de-complexidade-das-atividade-por-caso-de-uso)
+- [Detalhamento Estimativas de Complexidade](https://github.com/enzzopp/projeto-smau/wiki/2.1-%E2%80%90-Detalhamento-Planejamento#avalia%C3%A7%C3%A3o-de-complexidade-das-atividade-por-caso-de-uso)
 
 ## Dados
 
