@@ -5,6 +5,8 @@ O **SMAU – Sistema de Mapeamento da Arborização Urbana** tem como objetivo m
 
 Com essas informações organizadas em um banco de dados, será possível aprimorar a **gestão da arborização urbana**, prevenindo quedas, otimizando os processos de manutenção e promovendo um ambiente mais sustentável e seguro para a população.  
 
+---
+
 ## 🧭 Fases do Projeto
 
 ### 🔹 1. Iniciação:
