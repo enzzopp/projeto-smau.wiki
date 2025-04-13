@@ -1,4 +1,4 @@
-## 🔹 HU / Backlog
+# 🔹 HU / Backlog
 
 | ID | Detalhes |
 |----------------|----------|
@@ -14,7 +14,7 @@
 | HU10 | Como cidadão, eu quero me cadastrar no sistema da SMAU. |
 | HU11 | Como prefeitura, quero me cadastrar no sistema da SMAU com perfil de administrador. |
 
-## 🔹 Estimativas de Complexidade
+# 🔹 Estimativas de Complexidade
 ## Casos de Uso (UC)
 
 | UC                              | Tipo de interação | Regras de Negócio | Entidades | Tipos de manipulação | Total PNAs | Coeficiente | PA  | DA  | PUC  |
@@ -50,8 +50,8 @@
 | Prazo                          | 25              |
 | Custo do Processo              | R$55,300.00     |
 
-## 🔹 Riscos
-## Pessoa/Cliente
+# 🔹 Riscos
+### Pessoa/Cliente
 | ID | Descrição | Fonte | Probabilidade | Impacto | Importância
 |--------------|-------------------|-----------------|-------------| ----------- |-------------| 
 | RISC0 | Falta de cooperação da prefeitura no mapeamento das árvores. | Pessoa/Cliente | Média | Alto | Alta
@@ -59,21 +59,21 @@
 | RISC2 | Imprecisão na atualização nos status das árvores. | Pessoa/Cliente | Média | Alto | Alta
 | RISC3 | Falta de Interação da comunidade. | Pessoa/Cliente | Média | Médio | Média
 
-## Tecnologia
+### Tecnologia
 | ID | Descrição | Fonte | Probabilidade | Impacto | Importância
 |--------------|-------------------|-----------------|-------------| ----------- |-------------|
 | RISC4 | Instabilidade das API's. | Tecnologia | Alta | Alto | Alta
 | RISC5 | Versionamento de API's | Tecnologia | Média | Baixo | Baixa
 | RISC6 | Instabilidade nos serviços de banco de dados na nuvem. | Tecnologia | Média | Alto | Alta
 
-## Projeto
+### Projeto
 | ID | Descrição | Fonte | Probabilidade | Impacto | Importância
 |--------------|-------------------|-----------------|-------------| ----------- |-------------| 
 | RISC7 | Atraso no cronograma definido. | Projeto | Baixa | Alto | Média
 | RISC8 | Ataques Cibernéticos. | Projeto | Média | Alto | Alta
 | RISC9 | Alto orçamento financeiro. | Projeto | Média | Médio | Média
 
-## 🔹 Plano de Contingência e Mitigação de Riscos
+## 🔹 Plano de Mitigação de Riscos
 ### Pessoa/Cliente
 
 | ID    | Ação de Mitigação (Probabilidade)                                                                 | Ação de Mitigação (Impacto)                                                                 |
@@ -100,7 +100,7 @@
 | RISC9 | Monitorar os custos com ferramentas de gestão orçamentária e revisões periódicas.             | Definir escopo mínimo viável e alternativas de menor custo para entregas críticas.         |
 
 
-### Contingência
+## 🔹 Plano de Contingência de Riscos
 
 ### Pessoa/Cliente
 
