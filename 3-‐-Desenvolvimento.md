@@ -90,7 +90,7 @@
 ![image](https://github.com/user-attachments/assets/be93b1c9-34db-480f-9258-45e7a297d893)
 
 # 🔹 Detalhamento Casos de Uso
-## UC 01 - Visualizar Mapa Arbóreo
+UC 01 - Visualizar Mapa Arbóreo
 
 | Item             | Descrição                                                                 |
 |------------------|---------------------------------------------------------------------------|
@@ -125,7 +125,7 @@
 
 ---
 
-## UC 02 - Visualizar Informações da Árvore
+UC 02 - Visualizar Informações da Árvore
 
 | Item             | Descrição                                                         |
 |------------------|-------------------------------------------------------------------|
@@ -151,7 +151,7 @@
 
 ---
 
-## UC 03 - Realizar Cadastro de Usuário
+UC 03 - Realizar Cadastro de Usuário
 
 | Item             | Descrição                                                         |
 |------------------|-------------------------------------------------------------------|
@@ -183,7 +183,7 @@
 
 ---
 
-## UC 04 - Abrir Chamado
+UC 04 - Abrir Chamado
 
 | Item             | Descrição                                                                 |
 |------------------|---------------------------------------------------------------------------|
@@ -221,7 +221,7 @@
 
 ---
 
-## UC 05 - Realizar Cadastro de Árvore
+UC 05 - Realizar Cadastro de Árvore
 
 | Item             | Descrição                                                                  |
 |------------------|----------------------------------------------------------------------------|
@@ -256,7 +256,7 @@
 
 ---
 
-## UC 06 - Realizar Cadastro de Colaborador
+UC 06 - Realizar Cadastro de Colaborador
 
 | Item             | Descrição                                                           |
 |------------------|---------------------------------------------------------------------|
@@ -289,7 +289,7 @@
 
 ---
 
-## UC 07 - Atender Chamado
+UC 07 - Atender Chamado
 
 | Item             | Descrição                                                                   |
 |------------------|-----------------------------------------------------------------------------|
@@ -315,7 +315,7 @@
 
 ---
 
-## UC 08 - Alterar Status do Chamado
+UC 08 - Alterar Status do Chamado
 
 | Item             | Descrição                                                           |
 |------------------|---------------------------------------------------------------------|
