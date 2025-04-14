@@ -27,9 +27,9 @@
 | UC_2: Visualizar informações da Árvore | 5                 | 1                 | 2         | 1                    | 9          | 1           | 9   | 18  | 4.5  |
 | UC_3: Realizar Cadastro Usuário  | 5                 | 1                 | 1         | 2                    | 9          | 1           | 9   | 18  | 4.5  |
 | UC_4: Abrir Chamado              | 5                 | 1                 | 1         | 2                    | 9          | 1           | 9   | 18  | 4.5  |
-| UC_5: Realizar Cadastro Árvore   | 5                 | 1                 | 1         | 2                    | 9         | 1           | 9  | 18  | 6.5  |
+| UC_5: Realizar Cadastro Árvore   | 5                 | 1                 | 1         | 2                    | 9         | 1           | 9  | 18  | 4.5 |
 | UC_6: Realizar Cadastro Colaborador | 5                 | 1                 | 1         | 2                    | 9          | 1           | 9   | 18  | 4.5  |
-| UC_7: Atender Chamado            | 5                 | 1                 | 1         | 3                    | 10         | 1           | 10  | 18  | 5.5  |
+| UC_7: Atender Chamado            | 5                 | 1                 | 1         | 3                    | 10         | 1           | 10  | 18  | 5  |
 | UC_8: Alterar Status Chamado     | 5                 | 1                 | 1         | 2                    | 9          | 1           | 9   | 18  | 4.5  |
 | **TOTAL**                        |                   |                   |           |                      |  |             |     |     |    **39.5**    |
 
