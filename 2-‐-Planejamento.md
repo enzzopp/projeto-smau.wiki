@@ -21,7 +21,7 @@
 
 ## Casos de Uso (UC)
 
-| UC                              | Tipo de interação | Regras de Negócio | Entidades | Tipos de manipulação | Total PNAs | Coeficiente | PA  | DA  | PUC  |
+| UC                              | Tipo de interação | Regras de Negócio | Entidades | Tipos de manipulação | Total PNAs | Coeficiente | Pontos Ajustados (PA)  | Dimensões de Ambiente(DA)  | PUC  |
 |----------------------------------|-------------------|-------------------|-----------|----------------------|------------|-------------|-----|-----|------|
 | UC_1: Visualizar Mapa Arbóreo    | 6                 | 1                 | 2         | 1                    | 10         | 1           | 10  | 18  | 5.0  |
 | UC_2: Visualizar informações da Árvore | 5                 | 1                 | 2         | 1                    | 9          | 1           | 9   | 18  | 4.5  |
