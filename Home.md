@@ -20,9 +20,9 @@ Documentação inicial com foco na estrutura conceitual.
 Planejamento detalhado das entregas e organização do trabalho.
 
 - [HU / Backlog](https://github.com/enzzopp/projeto-smau/wiki/Hist%C3%B3rias-de-Usu%C3%A1rio)  
-- [Estimativas](https://github.com/enzzopp/projeto-smau/wiki/Estimativa-de-Complexidade)  
-- [Riscos](https://github.com/enzzopp/projeto-smau/wiki/Riscos)  
-- [Cronograma](https://github.com/enzzopp/projeto-smau/wiki/Cronograma)  
+- [Estimativas](https://github.com/enzzopp/projeto-smau/wiki/2-%E2%80%90-Planejamento#-estimativas-de-complexidade)  
+- [Riscos](https://github.com/enzzopp/projeto-smau/wiki/2-%E2%80%90-Planejamento#-riscos)  
+- [Cronograma](https://github.com/enzzopp/projeto-smau/wiki/2-%E2%80%90-Planejamento#-cronograma)  
 
 ---
 
