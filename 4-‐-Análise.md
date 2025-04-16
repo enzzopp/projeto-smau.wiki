@@ -12,3 +12,31 @@
 | + Cadastrar Chamado da Árvore para Retirada        | X            |               |
 | + Obter Dados do Chamado                           | X            |               | 
 | + Atender Chamado                                  | X            |               |
+
+# 🔹 Serviços Candidatos Identificados
+
+```mermaid
+classDiagram
+
+class ServicoUsuario {
+    +RealizarCadastroUsuario()
+    +ObterDadosUsuario()
+    +CadastrarChamadoPoda()
+    +CadastrarChamadoRetirada()
+}
+
+class ServicoPrefeitura {
+    +RealizarCadastroPrefeitura()
+    +ObterDadosPrefeitura()
+    +ObterDadosChamado()
+    +AtenderChamado()
+}
+
+class ServicoArvore {
+    +ObterDadosArvore()
+    +RealizarCadastroArvore()
+}
+
+class ServicoAPI {
+    +ConsultarAPI()
+}
