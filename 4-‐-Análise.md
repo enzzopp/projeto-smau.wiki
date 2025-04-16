@@ -15,29 +15,4 @@
 
 # 🔹 Serviços Candidatos Identificados
 
-```mermaid
-classDiagram
-
-class "<<ServicoUsuario>>" {
-    +Realizar Cadastro Usuário
-    +Obter dados do usuário
-    +Cadastrar Chamado da Árvore para Poda
-    +Cadastrar Chamado da Árvore para Retirada
-}
-
-class "<<ServicoPrefeitura>>" {
-    +Realizar Cadastro Prefeitura
-    +Obter dados da Prefeitura
-    +Obter Dados Chamado
-    +Atender Chamado
-}
-
-class "<<ServicoArvore>>" {
-    +Obter dados Árvore
-    +Realizar Cadastro Árvore
-}
-
-class "<<ServicoAPI>>" {
-    +Consultar API
-}
-
+![analise drawio (1)](https://github.com/user-attachments/assets/de37144e-e04b-42f5-a505-193267ccb840)
