@@ -18,25 +18,26 @@
 ```mermaid
 classDiagram
 
-class ServicoUsuario {
-    +RealizarCadastroUsuario()
-    +ObterDadosUsuario()
-    +CadastrarChamadoPoda()
-    +CadastrarChamadoRetirada()
+class "<<ServicoUsuario>>" {
+    +Realizar Cadastro Usuário
+    +Obter dados do usuário
+    +Cadastrar Chamado da Árvore para Poda
+    +Cadastrar Chamado da Árvore para Retirada
 }
 
-class ServicoPrefeitura {
-    +RealizarCadastroPrefeitura()
-    +ObterDadosPrefeitura()
-    +ObterDadosChamado()
-    +AtenderChamado()
+class "<<ServicoPrefeitura>>" {
+    +Realizar Cadastro Prefeitura
+    +Obter dados da Prefeitura
+    +Obter Dados Chamado
+    +Atender Chamado
 }
 
-class ServicoArvore {
-    +ObterDadosArvore()
-    +RealizarCadastroArvore()
+class "<<ServicoArvore>>" {
+    +Obter dados Árvore
+    +Realizar Cadastro Árvore
 }
 
-class ServicoAPI {
-    +ConsultarAPI()
+class "<<ServicoAPI>>" {
+    +Consultar API
 }
+
