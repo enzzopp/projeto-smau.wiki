@@ -31,7 +31,7 @@
 | UC_6: Realizar Cadastro Colaborador | 5                 | 1                 | 1         | 2                    | 9          | 1           | 9   | 18  | 4.5  |
 | UC_7: Atender Chamado            | 5                 | 1                 | 1         | 3                    | 10         | 1           | 10  | 18  | 5  |
 | UC_8: Alterar Status Chamado     | 5                 | 1                 | 1         | 2                    | 9          | 1           | 9   | 18  | 4.5  |
-| **TOTAL**                        |                   |                   |           |                      |  |             |     |     |    **39.5**    |
+| **TOTAL**                        |                   |                   |           |                      |  |             |     |     |    **37**    |
 
 - [Detalhamento Estimativas de Complexidade](https://github.com/enzzopp/projeto-smau/wiki/2.1-%E2%80%90-Detalhamento-Planejamento#avalia%C3%A7%C3%A3o-hist%C3%B3rias-de-usu%C3%A1rio---crit%C3%A9rios-de-aceita%C3%A7%C3%A3o)
 
@@ -50,9 +50,9 @@
 
 | Dados                          | Valor           |
 |---------------------------------|-----------------|
-| Esforço                        | 790             |
-| Prazo                          | 25              |
-| Custo do Processo              | R$55,300.00     |
+| Esforço                        | 740             |
+| Prazo                          | 23              |
+| Custo do Processo              | R$51,800.00     |
 
 # 🔹 Riscos
 ### Pessoa/Cliente
