@@ -20,3 +20,18 @@
 # 🔹 Camada de Serviços
 
 ![image](https://github.com/user-attachments/assets/862076ea-abd8-4f3a-a083-ea8241128fc8)
+
+# 🔹 Análise de GAPS
+
+O SMAU prevê, como um possível cenário de reuso, a integração com **APIs de geolocalização** para as operações já existentes, como:
+
+- **Realizar Cadastro Árvore**
+- **Consultar API**
+
+As demais funcionalidades previstas no escopo do sistema **ainda não existem** e serão **implementadas progressivamente** ao longo do projeto, conforme o planejamento estabelecido.
+
+| Serviço Candidato | Operação Candidata          | Cenário de Reuso                       |
+|-------------------|-----------------------------|----------------------------------------|
+| Árvore            | Realizar Cadastro Árvore    | Operação realizada por um serviço.     |
+| API               | Consultar API               | Operação realizada por um serviço.     |
+
