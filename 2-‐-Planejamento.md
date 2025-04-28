@@ -206,6 +206,7 @@ flowchart TD
 
     RegistroRecusa --> Fim
 
+
 ---
 
 Dessa forma, garantimos a rastreabilidade, a integridade dos artefatos e a qualidade contínua do projeto.
