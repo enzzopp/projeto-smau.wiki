@@ -169,6 +169,28 @@ A cada modificação, foi usado o recurso de **versionamento** para descrever as
 O responsável pela revisão de cada Item de Configuração (IC) é o membro da equipe que realizou o commit no **GitHub** e a própria professora orientadora do projeto.  
 Para cada commit realizado é possível identificar o autor, o que facilita o rastreamento de quem revisou e aprovou determinada alteração no projeto.
 
+## Controle de Mudanças
+
+Durante a execução do projeto, adotamos práticas estruturadas de controle e acompanhamento de mudanças, assegurando que qualquer alteração nos artefatos fosse devidamente registrada, avaliada e implementada com segurança. O processo seguiu as seguintes etapas:
+
+1. **Identificação da Origem**  
+As solicitações de mudança surgiram a partir de revisões realizadas por especialistas ou de ajustes identificados pela própria equipe durante o desenvolvimento.
+
+2. **Análise da Mudança**  
+Cada proposta foi analisada para compreender o escopo da alteração e determinar quais artefatos do projeto seriam impactados.
+
+3. **Análise de Impacto**  
+Avaliamos os possíveis impactos da mudança em outros documentos, funcionalidades e prazos, garantindo uma visão completa antes da execução.
+
+4. **Execução da Mudança**  
+Após aprovação, a alteração foi implementada pela equipe, com a devida atualização dos documentos ou funcionalidades afetadas. Todas as modificações foram registradas no **GitHub**, utilizando commits devidamente comentados.
+
+5. **Revisão da Mudança**  
+Após a implementação, as alterações passaram por uma revisão para assegurar que foram aplicadas corretamente e não geraram efeitos colaterais indesejados.
+
+---
+
+Dessa forma, garantimos a rastreabilidade, a integridade dos artefatos e a qualidade contínua do projeto.
 
 
 
