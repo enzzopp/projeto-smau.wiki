@@ -157,7 +157,7 @@
 
 ---
 
-## Descrição das Alterações
+## Descrição das Alterações e Controle de Versão
 
 As alterações dos Itens de Configuração (ICs) foram registradas no **GitHub**.  
 A cada modificação, foi usado o recurso de **versionamento** para descrever as mudanças revisões realizadas. Esse recurso é fornecido pelo próprio GitHub Wiki.  
