@@ -170,7 +170,8 @@ O responsável pela revisão de cada Item de Configuração (IC) é o membro da 
 Para cada commit realizado é possível identificar o autor, o que facilita o rastreamento de quem revisou e aprovou determinada alteração no projeto.
 
 ## Controle de Mudanças
-![image](https://github.com/user-attachments/assets/033d30e3-7dbd-4fe5-a54e-0c6bbc5d5639)
+
+![controle_mudancas_diagrama](https://github.com/user-attachments/assets/1d60ce2d-c09a-4f3a-89a9-5cdbe328d8fc)
 
 
 Durante a execução do projeto, adotamos práticas estruturadas de controle e acompanhamento de mudanças, assegurando que qualquer alteração nos artefatos fosse devidamente registrada, avaliada e implementada com segurança. O processo seguiu as seguintes etapas:
