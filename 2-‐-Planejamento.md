@@ -141,6 +141,9 @@
 
 ![image](https://github.com/user-attachments/assets/d9fca4e8-bbda-4d17-a3e2-3a74a03399fd)
 
+
+# Gestão de Configuração do Projeto
+---
 ## Nome e Especificação dos ICs
 
 | ID do IC | Descrição                    | Justificativa                                                                                   |
@@ -155,8 +158,6 @@
 | IC08     | Regras de Negócio              | Definir formalmente as regras que o sistema deve respeitar de acordo com as necessidades do negócio |
 | IC09     | Product Backlog                | Listar e priorizar as funcionalidades que precisam ser desenvolvidas no projeto                |
 
-#Gestão de Configuração do Projeto
----
 
 ## Baseline Estabelecida
 
