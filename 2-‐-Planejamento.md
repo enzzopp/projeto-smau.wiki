@@ -155,13 +155,7 @@
 | IC08     | Regras de Negócio              | Definir formalmente as regras que o sistema deve respeitar de acordo com as necessidades do negócio |
 | IC09     | Product Backlog                | Listar e priorizar as funcionalidades que precisam ser desenvolvidas no projeto                |
 
----
-
-## Descrição das Alterações e Controle de Versão
-
-As alterações dos Itens de Configuração (ICs) foram registradas no **GitHub**.  
-A cada modificação, foi usado o recurso de **versionamento** para descrever as mudanças revisões realizadas. Esse recurso é fornecido pelo próprio GitHub Wiki.  
-
+#Gestão de Configuração do Projeto
 ---
 
 ## Baseline Estabelecida
@@ -177,8 +171,13 @@ A cada modificação, foi usado o recurso de **versionamento** para descrever as
 - Product Owner
 - Professora Orientadora
 
-**Observação**
-Esta baseline foi registrada utilizando o recurso de versionamento do GitHub, assegurando o rastreio preciso do estado do projeto.
+---
+
+## Descrição das Alterações e Controle de Versão
+
+As alterações dos Itens de Configuração (ICs) foram registradas no **GitHub**.  
+A cada modificação, foi usado o recurso de **versionamento** para descrever as mudanças revisões realizadas. Esse recurso é fornecido pelo próprio GitHub Wiki.  
+
 
 ---
 
