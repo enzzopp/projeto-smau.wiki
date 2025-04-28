@@ -196,7 +196,7 @@ Após a implementação, as alterações passaram por uma revisão para assegura
 
 ---
 
-Execução de Auditorias de GCS
+## Execução de Auditorias de GCS
 
 Durante o desenvolvimento do projeto, realizamos auditorias de configuração com o objetivo de garantir a conformidade dos artefatos armazenados no repositório do GitHub. Essas auditorias buscaram assegurar que:
 
