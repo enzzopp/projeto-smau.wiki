@@ -172,6 +172,12 @@
 - Product Owner
 - Professora Orientadora
 
+**Controle de Alterações a partir da Baseline**
+
+Qualquer modificação nos artefatos incluídos nesta baseline deverá:
+- Ser registrada formalmente como uma solicitação de mudança.
+- Seguir as etapas descritas no Processo de Controle de Mudanças.
+- Ser aprovada pela equipe e pela orientadora antes da implementação.
 ---
 
 ## Descrição das Alterações e Controle de Versão
@@ -182,12 +188,6 @@ A cada modificação, foi usado o recurso de **versionamento** para descrever as
 
 ---
 
-** Controle de Alterações a partir da Baseline**
-
-Qualquer modificação nos artefatos incluídos nesta baseline deverá:
-- Ser registrada formalmente como uma solicitação de mudança.
-- Seguir as etapas descritas no Processo de Controle de Mudanças.
-- Ser aprovada pela equipe e pela orientadora antes da implementação.
 
 ## Controle de Mudanças
 
