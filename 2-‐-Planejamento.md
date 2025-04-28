@@ -170,6 +170,8 @@ O responsável pela revisão de cada Item de Configuração (IC) é o membro da 
 Para cada commit realizado é possível identificar o autor, o que facilita o rastreamento de quem revisou e aprovou determinada alteração no projeto.
 
 ## Controle de Mudanças
+![image](https://github.com/user-attachments/assets/033d30e3-7dbd-4fe5-a54e-0c6bbc5d5639)
+
 
 Durante a execução do projeto, adotamos práticas estruturadas de controle e acompanhamento de mudanças, assegurando que qualquer alteração nos artefatos fosse devidamente registrada, avaliada e implementada com segurança. O processo seguiu as seguintes etapas:
 
@@ -187,25 +189,6 @@ Após aprovação, a alteração foi implementada pela equipe, com a devida atua
 
 5. **Revisão da Mudança**  
 Após a implementação, as alterações passaram por uma revisão para assegurar que foram aplicadas corretamente e não geraram efeitos colaterais indesejados.
-
-# Fluxograma Elaborado - Controle de Mudanças
-
-```mermaid
-flowchart TD
-    Start([Início]) --> Origem[Identificação da Origem]
-    Origem --> AnaliseMudanca[Análise da Mudança]
-    AnaliseMudanca --> Impacto[Análise de Impacto]
-
-    Impacto --> Decisao{Mudança Aprovada?}
-    Decisao -- Sim --> Execucao[Execução da Mudança]
-    Decisao -- Não --> RegistroRecusa[Registrar Recusa]
-
-    Execucao --> Registro[Registrar Alterações no GitHub]
-    Registro --> Revisao[Revisão da Mudança]
-    Revisao --> Fim([Fim])
-
-    RegistroRecusa --> Fim
-
 
 ---
 
