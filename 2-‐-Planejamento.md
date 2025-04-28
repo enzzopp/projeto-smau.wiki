@@ -188,15 +188,23 @@ Após aprovação, a alteração foi implementada pela equipe, com a devida atua
 5. **Revisão da Mudança**  
 Após a implementação, as alterações passaram por uma revisão para assegurar que foram aplicadas corretamente e não geraram efeitos colaterais indesejados.
 
-# Diagrama - Controle de Mudanças
+# Fluxograma Elaborado - Controle de Mudanças
 
 ```mermaid
 flowchart TD
-    A[Identificação da Origem] --> B[Análise da Mudança]
-    B --> C[Análise de Impacto]
-    C --> D[Execução da Mudança]
-    D --> E[Revisão da Mudança]
+    Start([Início]) --> Origem[Identificação da Origem]
+    Origem --> AnaliseMudanca[Análise da Mudança]
+    AnaliseMudanca --> Impacto[Análise de Impacto]
 
+    Impacto --> Decisao{Mudança Aprovada?}
+    Decisao -- Sim --> Execucao[Execução da Mudança]
+    Decisao -- Não --> RegistroRecusa[Registrar Recusa]
+
+    Execucao --> Registro[Registrar Alterações no GitHub]
+    Registro --> Revisao[Revisão da Mudança]
+    Revisao --> Fim([Fim])
+
+    RegistroRecusa --> Fim
 
 ---
 
