@@ -166,23 +166,23 @@ A cada modificação, foi usado o recurso de **versionamento** para descrever as
 
 ## Baseline Estabelecida
 
-# Data de criação
+**Data de criação**
 - **10/03/2025**
 
-# Artefatos
+**Artefatos**
 - GitHub Wiki
 
-## Responsáveis pela aprovação de IC's
+**Responsáveis pela aprovação de IC's**
 - Gestor
 - Product Owner
 - Professora Orientadora
 
-## Observação
+**Observação**
 Esta baseline foi registrada utilizando o recurso de versionamento do GitHub, assegurando o rastreio preciso do estado do projeto.
 
 ---
 
-# Controle de Alterações a partir da Baseline
+** Controle de Alterações a partir da Baseline**
 
 Qualquer modificação nos artefatos incluídos nesta baseline deverá:
 - Ser registrada formalmente como uma solicitação de mudança.
