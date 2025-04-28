@@ -188,6 +188,16 @@ Após aprovação, a alteração foi implementada pela equipe, com a devida atua
 5. **Revisão da Mudança**  
 Após a implementação, as alterações passaram por uma revisão para assegurar que foram aplicadas corretamente e não geraram efeitos colaterais indesejados.
 
+# Diagrama - Controle de Mudanças
+
+```mermaid
+flowchart TD
+    A[Identificação da Origem] --> B[Análise da Mudança]
+    B --> C[Análise de Impacto]
+    C --> D[Execução da Mudança]
+    D --> E[Revisão da Mudança]
+
+
 ---
 
 Dessa forma, garantimos a rastreabilidade, a integridade dos artefatos e a qualidade contínua do projeto.
