@@ -141,3 +141,34 @@
 
 ![image](https://github.com/user-attachments/assets/d9fca4e8-bbda-4d17-a3e2-3a74a03399fd)
 
+## Nome e Especificação dos ICs
+
+| ID do IC | Descrição                    | Justificativa                                                                                   |
+|:--------:|:------------------------------|:-----------------------------------------------------------------------------------------------|
+| IC01     | Canvas do Projeto              | Definir de forma visual e resumida os principais elementos iniciais do projeto (justificativa, objetivos, stakeholders, entregas etc.) |
+| IC02     | Quadro Kanban                  | Controlar o andamento das tarefas e organizar visualmente as atividades do projeto             |
+| IC03     | Cronograma                     | Planejar e acompanhar os prazos de execução de cada fase do projeto                            |
+| IC04     | Modelo de Processo As Is       | Representar o processo atual antes da implementação do sistema                                |
+| IC05     | Modelo de Processo To Be       | Representar o processo futuro, após a implantação do sistema, com melhorias propostas         |
+| IC06     | Diagrama de Casos de Uso       | Representar graficamente as interações dos usuários com o sistema                              |
+| IC07     | Requisitos Não Funcionais      | Documentar características do sistema relacionadas a desempenho, segurança, usabilidade, entre outros |
+| IC08     | Regras de Negócio              | Definir formalmente as regras que o sistema deve respeitar de acordo com as necessidades do negócio |
+| IC09     | Product Backlog                | Listar e priorizar as funcionalidades que precisam ser desenvolvidas no projeto                |
+
+---
+
+## Descrição das Alterações
+
+As alterações dos Itens de Configuração (ICs) foram registradas no **GitHub**.  
+A cada modificação, foi usado o recurso de **versionamento** para descrever as mudanças revisões realizadas. Esse recurso é fornecido pelo próprio GitHub Wiki.  
+
+---
+
+## Identificação do Responsável pela Revisão do IC
+
+O responsável pela revisão de cada Item de Configuração (IC) é o membro da equipe que realizou o commit no **GitHub** e a própria professora orientadora do projeto.  
+Para cada commit realizado é possível identificar o autor, o que facilita o rastreamento de quem revisou e aprovou determinada alteração no projeto.
+
+
+
+
