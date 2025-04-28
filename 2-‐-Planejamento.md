@@ -175,24 +175,25 @@ Para cada commit realizado é possível identificar o autor, o que facilita o ra
 
 Durante a execução do projeto, adotamos práticas estruturadas de controle e acompanhamento de mudanças, assegurando que qualquer alteração nos artefatos fosse devidamente registrada, avaliada e implementada com segurança. O processo seguiu as seguintes etapas:
 
-1. **Identificação da Origem**  
+1. **Registrar Mudanças**  
 As solicitações de mudança surgiram a partir de revisões realizadas por especialistas ou de ajustes identificados pela própria equipe durante o desenvolvimento.
 
-2. **Análise da Mudança**  
-Cada proposta foi analisada para compreender o escopo da alteração e determinar quais artefatos do projeto seriam impactados.
+2. **Avaliar Mudança**  
+Cada proposta foi analisada para compreender o escopo da alteração e determinar quais artefatos do projeto seriam impactados. Isso cabe a gestor(a) do projeto realizar a avaliação em conjunto com o time.
 
-3. **Análise de Impacto**  
-Avaliamos os possíveis impactos da mudança em outros documentos, funcionalidades e prazos, garantindo uma visão completa antes da execução.
+3. **Estimar prazo e custo**  
+Avaliamos os possíveis impactos da mudança em outros documentos, funcionalidades e prazos, garantindo uma visão completa antes da execução. Executado pelo Gestor(a) e Product Owner.
 
-4. **Execução da Mudança**  
-Após aprovação, a alteração foi implementada pela equipe, com a devida atualização dos documentos ou funcionalidades afetadas. Todas as modificações foram registradas no **GitHub**, utilizando commits devidamente comentados.
+4. **Acompanhar Status da Solicitação de Mudança**
+Aguardar o retorno da atividade anterior (passo 3).
 
-5. **Revisão da Mudança**  
-Após a implementação, as alterações passaram por uma revisão para assegurar que foram aplicadas corretamente e não geraram efeitos colaterais indesejados.
+5. **Execução da Mudança**  
+Após aprovação, a alteração foi implementada pela equipe, com a devida atualização dos documentos ou funcionalidades afetadas. Todas as modificações foram registradas no **GitHub**, utilizando commits devidamente comentados. (Equipe em geral)
+
+6. **Revisão da Mudança**  
+Após a implementação, as alterações passaram por uma revisão para assegurar que foram aplicadas corretamente e não geraram efeitos colaterais indesejados. (Orientadora do Projeto)
 
 ---
-
-Dessa forma, garantimos a rastreabilidade, a integridade dos artefatos e a qualidade contínua do projeto.
 
 
 
