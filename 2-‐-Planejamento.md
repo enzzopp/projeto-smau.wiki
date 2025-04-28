@@ -186,7 +186,7 @@ Cada proposta foi analisada para compreender o escopo da alteração e determina
 Avaliamos os possíveis impactos da mudança em outros documentos, funcionalidades e prazos, garantindo uma visão completa antes da execução. Executado pelo Gestor(a) e Product Owner.
 
 4. **Acompanhar Status da Solicitação de Mudança**
-Aguardar o retorno da atividade anterior (passo 3).
+Aguardar o retorno da atividade anterior para continuidade da tarefa ou não (passo 3).
 
 5. **Execução da Mudança**  
 Após aprovação, a alteração foi implementada pela equipe, com a devida atualização dos documentos ou funcionalidades afetadas. Todas as modificações foram registradas no **GitHub**, utilizando commits devidamente comentados. (Equipe em geral)
