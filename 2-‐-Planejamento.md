@@ -164,10 +164,30 @@ A cada modificação, foi usado o recurso de **versionamento** para descrever as
 
 ---
 
-## Identificação do Responsável pela Revisão do IC
+## Baseline Estabelecida
 
-O responsável pela revisão de cada Item de Configuração (IC) é o membro da equipe que realizou o commit no **GitHub** e a própria professora orientadora do projeto.  
-Para cada commit realizado é possível identificar o autor, o que facilita o rastreamento de quem revisou e aprovou determinada alteração no projeto.
+# Data de criação
+- **10/03/2025**
+
+# Artefatos
+- GitHub Wiki
+
+## Responsáveis pela aprovação de IC's
+- Gestor
+- Product Owner
+- Professora Orientadora
+
+## Observação
+Esta baseline foi registrada utilizando o recurso de versionamento do GitHub, assegurando o rastreio preciso do estado do projeto.
+
+---
+
+# Controle de Alterações a partir da Baseline
+
+Qualquer modificação nos artefatos incluídos nesta baseline deverá:
+- Ser registrada formalmente como uma solicitação de mudança.
+- Seguir as etapas descritas no Processo de Controle de Mudanças.
+- Ser aprovada pela equipe e pela orientadora antes da implementação.
 
 ## Controle de Mudanças
 
@@ -189,7 +209,7 @@ Avaliamos os possíveis impactos da mudança em outros documentos, funcionalidad
 Aguardar o retorno da atividade anterior para continuidade da tarefa ou não (passo 3).
 
 5. **Execução da Mudança**  
-Após aprovação, a alteração foi implementada pela equipe, com a devida atualização dos documentos ou funcionalidades afetadas. Todas as modificações foram registradas no **GitHub**, utilizando commits devidamente comentados. (Equipe em geral)
+Após aprovação, a alteração foi implementada pela equipe, com a devida atualização dos documentos ou funcionalidades afetadas. Todas as modificações foram registradas no **GitHub**. (Equipe em geral)
 
 6. **Revisão da Mudança**  
 Após a implementação, as alterações passaram por uma revisão para assegurar que foram aplicadas corretamente e não geraram efeitos colaterais indesejados. (Orientadora do Projeto)
@@ -205,4 +225,9 @@ Durante o desenvolvimento do projeto, realizamos auditorias de configuração co
 - Todos os Itens de Configuração (ICs) necessários estavam presentes, atualizados e devidamente organizados no repositório.
 
 - A estrutura dos documentos e artefatos mantinha consistência em relação ao que foi planejado e desenvolvido nas diferentes fases do projeto.
+
+---
+
+
+
 
