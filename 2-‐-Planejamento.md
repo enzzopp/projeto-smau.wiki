@@ -196,5 +196,13 @@ Após a implementação, as alterações passaram por uma revisão para assegura
 
 ---
 
+Execução de Auditorias de GCS
 
+Durante o desenvolvimento do projeto, realizamos auditorias de configuração com o objetivo de garantir a conformidade dos artefatos armazenados no repositório do GitHub. Essas auditorias buscaram assegurar que:
+
+- As baselines estavam alinhadas com os padrões estabelecidos e os requisitos definidos no projeto.
+
+- Todos os Itens de Configuração (ICs) necessários estavam presentes, atualizados e devidamente organizados no repositório.
+
+- A estrutura dos documentos e artefatos mantinha consistência em relação ao que foi planejado e desenvolvido nas diferentes fases do projeto.
 
