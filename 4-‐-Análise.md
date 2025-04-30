@@ -44,3 +44,101 @@ As demais funcionalidades previstas no escopo do sistema **ainda não existem** 
 | Árvore            | Realizar Cadastro Árvore    | Operação realizada por um serviço.     |
 | API               | Consultar API               | Operação realizada por um serviço.     |
 
+# 🔹 Esquemas de Mensagens dos Serviços 
+
+
+# 🔹 Esquemas Interfaces dos Serviços 
+
+# 🔹 Políticas e SLA’s das Operações dos Serviços
+# Serviços, Políticas e SLA's
+
+---
+
+## Serviço Usuário
+
+- Autenticação em 2 Fatores (2FA) obrigatória para login e atualização de dados.  
+- Criptografia de todos os dados pessoais no armazenamento e na comunicação.  
+- Restrição de Cadastro: permitido apenas 1 cadastro por CPF.  
+
+**SLA's:**
+- Disponibilidade: 99,9%  
+- Tempo máximo de resposta para inserção/obtenção dos dados: 2 segundos  
+- Sucesso de inserção/edição: 99%  
+
+---
+
+## Serviço Prefeitura
+
+- Autenticação em 2 Fatores (2FA) obrigatória para login e atualização de dados.  
+- Criptografia de todos os dados pessoais no armazenamento e na comunicação.  
+- Restrição de Cadastro: permitido apenas 1 cadastro por CPF.  
+- Registro de logs de alteração dos dados.  
+
+**SLA's:**
+- Disponibilidade: 99,9%  
+- Tempo máximo de resposta para inserção/obtenção dos dados: 2 segundos  
+- Sucesso de inserção/edição: 99%  
+
+---
+
+## Serviço Chamado
+
+- Abertura de chamados liberada apenas para usuários autenticados.  
+- Atualização e fechamento de chamados restrito à Prefeitura.  
+- Limite de uso: 1 chamado por árvore  
+
+**SLA's:**
+- Tempo de processamento para criação de chamado: até 3 segundos  
+- SLA de resposta inicial: até 24h úteis  
+- Disponibilidade de serviço: 95%  
+
+---
+
+## Serviço Árvore
+
+- Cadastro e edição apenas pela Prefeitura (perfil Admin).  
+- Obtenção de dados liberada para todos (anônimos podem ver o mapa).  
+
+**SLA's:**
+- Tempo para processamento do mapa: até 5 segundos  
+- Disponibilidade de serviço: 90%  
+
+---
+
+## Serviço API
+
+- Acesso restrito por chave de API autenticada.  
+- Limite de requisições: 1000 requisições por hora por chave.  
+
+**SLA's:**
+- Tempo de resposta máximo da API: 2 segundos  
+- Taxa de sucesso das requisições: 99%  
+- SLA de disponibilidade da API: 90%  
+
+---
+
+## Visualizar Mapa Arbóreo
+
+- Não é necessário autenticação para acessar o mapa  
+- Limite de 20 requisições por hora para atualizar mapa  
+
+**SLA's:**
+- Tempo máximo de resposta de geração do mapa: 5 segundos  
+- Taxa de sucesso na requisição: 90%  
+- Disponibilidade do serviço: 90%  
+
+---
+
+## Serviço Validar
+
+- Nenhum dado é armazenado.  
+- Acesso restrito a serviços internos que o requisitem (serviço usuário, árvore, chamado e árvore)  
+
+**SLA's:**
+- Tempo de processamento para validação de dados: até 2 segundos  
+- Taxa de sucesso da validação: 99%  
+- Capacidade de processamento: até 100 requisições por segundo  
+- Disponibilidade de serviço: 99%  
+
+
+# 🔹 Diagrama de Realização de Serviços  
