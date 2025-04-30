@@ -49,7 +49,8 @@ As demais funcionalidades previstas no escopo do sistema **ainda não existem** 
 
 
 # 🔹 Esquemas Interfaces dos Serviços 
-![analise drawio3](https://github.com/user-attachments/assets/3bd2b8ea-ea93-4e62-af5e-1b241c3b6891)
+![Interface_Design drawio](https://github.com/user-attachments/assets/92ccd985-163c-4227-ac25-67ce85a0dc7f)
+
 
 # 🔹 Políticas e SLA’s das Operações dos Serviços
 | **Serviço**              | **Políticas**                                                                                           | **SLA's**                                                                                               |
