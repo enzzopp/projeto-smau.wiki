@@ -12,6 +12,7 @@
 | Obter Localização da Prefeitura    | X            |               |
 | Atualizar Chamado                  |              | X             |
 | Obter Dados Chamado                |              | X             |
+| Inserir Dados Chamado                |X              |             |
 | Obter Dados Árvore                 |              | X             |
 | Inserir Dados da Árvore            | X            |               |
 | Consultar API                      |              | X             |
