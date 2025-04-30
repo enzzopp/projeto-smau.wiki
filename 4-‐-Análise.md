@@ -27,7 +27,8 @@
 
 # 🔹 Camada de Serviços
 
-![image](https://github.com/user-attachments/assets/862076ea-abd8-4f3a-a083-ea8241128fc8)
+![image](https://github.com/user-attachments/assets/b43a5d87-80dd-4d99-9dd9-0d048e72a9b6)
+
 
 # 🔹 Análise de GAPS
 
