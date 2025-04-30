@@ -1,17 +1,23 @@
 # 🔹Identificação de Operações Candidatas
 
-| Operação Candidata                                 | Modelo TO-BE | Casos de Uso  |
-|----------------------------------------------------|--------------|---------------|
-| + Realizar Cadastro de Árvore                      | X            |               |
-| + Realizar Cadastro de Usuário                     | X            |               |
-| + Realizar Cadastro de Prefeitura                  | X            |               |
-| + Obter Dados da Árvore                            | X            |               |
-| + Obter Dados do Usuário                           | X            |               |
-| + Obter Dados da Prefeitura                        | X            |               |
-| + Cadastrar Chamado da Árvore para Poda            | X            |               |
-| + Cadastrar Chamado da Árvore para Retirada        | X            |               |
-| + Obter Dados do Chamado                           | X            |               | 
-| + Atender Chamado                                  | X            |               |
+| Operação Candidata                  | Modelo TO-BE | Casos de Uso |
+|------------------------------------|--------------|---------------|
+| Listar Árvores                     |              | X             |
+| Obter Localização da Árvore        |              | X             |
+| Inserir Dados do Usuário           | X            |               |
+| Obter Dados do Usuário             |              | X             |
+| Obter Localização do Usuário       | X            |               |
+| Inserir Dados Prefeitura           | X            |               |
+| Obter Dados da Prefeitura          |              | X             |
+| Obter Localização da Prefeitura    | X            |               |
+| Atualizar Chamado                  |              | X             |
+| Obter Dados Chamado                |              | X             |
+| Obter Dados Árvore                 |              | X             |
+| Inserir Dados da Árvore            | X            |               |
+| Consultar API                      |              | X             |
+| Validar Dados                      |              | X             |
+
+
 
 # 🔹 Serviços Candidatos Identificados
 
