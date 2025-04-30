@@ -45,6 +45,7 @@ As demais funcionalidades previstas no escopo do sistema **ainda não existem** 
 | API               | Consultar API               | Operação realizada por um serviço.     |
 
 # 🔹 Esquemas de Mensagens dos Serviços 
+![analise drawio3](https://github.com/user-attachments/assets/8352ebb3-ab1f-4c8f-b746-83719de62cc0)
 
 
 # 🔹 Esquemas Interfaces dos Serviços 
