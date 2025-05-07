@@ -146,17 +146,28 @@
 ---
 ## Nome e Especificação dos ICs
 
-| ID do IC | Descrição                    | Justificativa                                                                                   |
-|:--------:|:------------------------------|:-----------------------------------------------------------------------------------------------|
-| IC01     | Canvas do Projeto              | Definir de forma visual e resumida os principais elementos iniciais do projeto (justificativa, objetivos, stakeholders, entregas etc.) |
-| IC02     | Quadro Kanban                  | Controlar o andamento das tarefas e organizar visualmente as atividades do projeto             |
-| IC03     | Cronograma                     | Planejar e acompanhar os prazos de execução de cada fase do projeto                            |
-| IC04     | Modelo de Processo As Is       | Representar o processo atual antes da implementação do sistema                                |
-| IC05     | Modelo de Processo To Be       | Representar o processo futuro, após a implantação do sistema, com melhorias propostas         |
-| IC06     | Diagrama de Casos de Uso       | Representar graficamente as interações dos usuários com o sistema                              |
-| IC07     | Requisitos Não Funcionais      | Documentar características do sistema relacionadas a desempenho, segurança, usabilidade, entre outros |
-| IC08     | Regras de Negócio              | Definir formalmente as regras que o sistema deve respeitar de acordo com as necessidades do negócio |
-| IC09     | Product Backlog                | Listar e priorizar as funcionalidades que precisam ser desenvolvidas no projeto                |
+| ID do IC | Nome                        | Descrição                                                                                     | Justificativa                                                                                 |
+|---------|-----------------------------|-----------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------|
+| IC01    | Canvas do Projeto           | Definir de forma visual e resumida os principais elementos iniciais do projeto               | Justificativa, objetivos, stakeholders, entregas etc.                                       |
+| IC02    | Quadro Kanban               | Controlar o andamento das tarefas e organizar visualmente as atividades do projeto           | Organização e acompanhamento de tarefas                                                     |
+| IC03    | Cronograma                  | Planejar e acompanhar os prazos de execução de cada fase do projeto                          | Gerenciar prazos e etapas                                                                   |
+| IC04    | Modelo de Processo As Is    | Representar o processo atual antes da implementação do sistema                               | Compreender o estado atual do processo                                                      |
+| IC05    | Modelo de Processo To Be    | Representar o processo futuro, após a implantação do sistema                                 | Visualizar melhorias e mudanças esperadas                                                   |
+| IC06    | Diagrama de Casos de Uso    | Representar graficamente as interações dos usuários com o sistema                            | Identificar funcionalidades e atores do sistema                                             |
+| IC07    | Requisitos Não Funcionais   | Documentar características do sistema como desempenho, segurança, usabilidade, etc.          | Garantir qualidade e restrições técnicas do sistema                                         |
+| IC08    | Regras de Negócio           | Definir formalmente as regras que o sistema deve respeitar                                   | Atender às necessidades e restrições do negócio                                             |
+| IC09    | Product Backlog             | Listar e priorizar as funcionalidades que precisam ser desenvolvidas                         | Planejamento ágil e gerenciamento de escopo                                                 |
+| IC10    | GitHub                      | Repositório e acompanhamento de todo o projeto                                                | Controle de versão e colaboração                                                            |
+| IC11    | Controle de Riscos          | Listar todos os riscos do projeto junto a possíveis soluções                                 | Antecipar e mitigar problemas                                                               |
+| IC12    | Estimativas do Projeto      | Saber em média quanto será gasto e quantas horas serão necessárias                           | Planejamento de custos e tempo                                                              |
+| IC13    | Histórias de Usuário        | Entender o que o usuário irá realizar dentro do aplicativo                                   | Capturar expectativas do usuário                                                            |
+| IC14    | Tarefas de Processo         | Detalhar o que cada tarefa será realizada no aplicativo                                      | Descrever atividades específicas no sistema                                                 |
+| IC15    | Especificações de Casos de Uso | Explicar cada interação do usuário com o sistema                                           | Detalhamento funcional das interações                                                      |
+| IC16    | Operações Candidatas        | Listar todas as operações realizadas pelo sistema                                            | Identificar funcionalidades possíveis                                                       |
+| IC17    | Operações Agrupadas         | Agrupar todas as operações em serviços do sistema                                            | Organização funcional e estrutural                                                         |
+| IC18    | Camada de Serviço           | Representar os serviços do sistema e suas interligações                                      | Visualizar arquitetura de serviços                                                          |
+| IC19    | Análise de Gap              | Verificar se alguma operação do sistema já foi realizada anteriormente ou se ainda não existe| Avaliar lacunas entre o estado atual e o desejado                                           |
+
 
 
 ## Baseline Estabelecida
