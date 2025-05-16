@@ -21,8 +21,7 @@
 
 
 # 🔹 Serviços Candidatos Identificados
-
-![analise1 drawio](https://github.com/user-attachments/assets/490fd5d2-ff71-4ef6-b633-fecb3e96a189)
+![image](https://github.com/user-attachments/assets/479fcb3c-0ff8-4838-a247-08f03ffb7ddf)
 
 
 # 🔹 Camada de Serviços
